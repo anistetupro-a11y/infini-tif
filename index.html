@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infini'Tif — Salon de coiffure à Nogent-sur-Seine | Femmes · Hommes · Enfants</title>
+  <meta name="description" content="Infini'Tif, salon de coiffure à Nogent-sur-Seine : femmes, hommes et enfants. Barbier. Vente de produits capillaires. Sans rendez-vous selon l'affluence." />
+  <meta name="format-detection" content="telephone=no" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-S+9hY5l1H4p2e8j3xXbUuX9o7H4s7TgW7l3Z6Gv2v9YpBf9qVY9E6p7Yh9CjFq3y8cJ6kUe0b1yq8Z1n8qgXg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Infini’Tif",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7 Rue de l'Étape au Vin",
+      "postalCode": "10400",
+      "addressLocality": "Nogent-sur-Seine",
+      "addressCountry": "FR"
+    },
+    "telephone": "+33 3 25 21 76 62",
+    "openingHours": [
+      "Mo-Th 09:00-18:30",
+      "Fr 09:00-20:00",
+      "Sa 08:30-17:00"
+    ]
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#222;
+      --muted:#6b6b6b;
+      --dark:#1e1e1e;
+      --primary:#d9cbbf;
+      --accent:#b8784e;
+      --ivory:#f7f5f2;
+      --light:#f5f3f0;
+      --card:#ffffff;
+      --shadow:0 8px 24px rgba(0,0,0,.08);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+    img{max-width:100%;display:block}
+    .container{max-width:1180px;margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;z-index:50;background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;box-shadow:var(--shadow)}
+    .header-row{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .logo{font-family:"Playfair Display",serif;font-weight:700;font-size:28px;color:#fff;text-decoration:none;letter-spacing:.3px}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px;opacity:.95}
+    nav a.active,nav a:hover{background:rgba(255,255,255,.18)}
+    .cta{display:flex;gap:10px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:10px 16px;font-weight:700;text-decoration:none;cursor:pointer;border:2px solid #fff;color:var(--accent);background:#fff}
+    .btn--ghost{background:transparent;color:#fff}
+    .btn:focus{outline:3px solid rgba(255,255,255,.6);outline-offset:2px}
+    .mobile-toggle{display:none;background:transparent;border:0;color:#fff;font-size:22px}
+    main{min-height:70vh}
+    .page{display:none}.page.active{display:block}
+    .hero{background:radial-gradient(1200px 400px at 100% -50%, rgba(184,120,78,.16), transparent 60%),radial-gradient(900px 300px at 0% -50%, rgba(217,203,191,.25), transparent 60%),linear-gradient(0deg,var(--ivory),#fff 60%);padding:72px 0 48px}
+    .hero h1{font-family:"Playfair Display",serif;font-size:44px;line-height:1.15;margin:10px 0 8px;color:var(--dark)}
+    .hero p.lead{font-size:18px;color:var(--muted);margin:0 auto 18px;max-width:720px}
+    .badges{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:10px 0 24px}
+    .badge{background:var(--light);color:var(--dark);padding:8px 14px;border-radius:999px;font-weight:700;border:1px solid #ece9e5}
+    .status{background:#22c55e;color:#fff}
+    .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .section{padding:56px 0}
+    .section h2{font-family:"Playfair Display",serif;font-size:34px;color:var(--dark);text-align:center;margin:0 0 14px}
+    .section p.section-sub{color:var(--muted);text-align:center;margin:0 auto 26px;max-width:720px}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}
+    .card{grid-column:span 4;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px;text-align:center}
+    .card i{font-size:40px;color:var(--accent);margin-bottom:8px}
+    .card h3{font-family:"Playfair Display",serif;margin:10px 0 6px;font-size:22px;color:var(--dark)}
+    .card p{color:var(--muted);margin:0}
+    .info-band{background:var(--light);border:1px solid #ece9e5;border-radius:var(--radius);padding:18px;text-align:center;margin-top:28px;color:var(--muted)}
+    .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .block{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+    .list{list-style:none;margin:0;padding:0}
+    .list li{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee;padding:10px 0}
+    .list li:last-child{border-bottom:none}
+    .today{background:var(--ivory);border-radius:12px;padding:10px 12px}
+    footer{background:var(--dark);color:#fff;margin-top:0}
+    .footer-top{padding:36px 0}
+    .footer-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+    .foot{grid-column:span 3}
+    .foot h4{font-family:"Playfair Display",serif;color:var(--primary);margin:0 0 10px}
+    .foot a{color:#ddd;text-decoration:none}
+    .foot a:hover{color:#fff}
+    .foot p{color:#d0d0d0;margin:.2rem 0}
+    .footer-bottom{border-top:1px solid #3b3b3b;text-align:center;color:#bcbcbc;padding:18px 0;font-size:14px}
+    @media (max-width: 900px){
+      .card{grid-column:span 12}
+      .cols{grid-template-columns:1fr}
+      .footer-grid .foot{grid-column:span 6}
+      nav{display:none}
+      nav.open{display:flex;flex-direction:column;align-items:center;padding:8px 0}
+      .mobile-toggle{display:inline-flex}
+    }
+    @media (max-width: 600px){
+      .footer-grid .foot{grid-column:span 12}
+    }
+    /* Before / After gallery */
+    .ba-wrap{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .ba-item{position:relative;border-radius:12px;overflow:hidden}
+    .ba-item img{width:100%;height:100%;object-fit:cover;display:block}
+    .ba-item figcaption{
+      position:absolute;top:8px;left:8px;padding:4px 10px;border-radius:999px;
+      font-weight:800;font-size:12px;background:rgba(0,0,0,.65);color:#fff;letter-spacing:.3px
+    }
+    /* Agrandir les cartes Avant/Après */
+    #galerie .card {
+      grid-column: span 12; /* la carte prend toute la largeur */
+    }
+    .ba-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr; /* 2 colonnes = Avant / Après */
+      gap: 20px;
+    }
+    .ba-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+  </style>
+</head>
+<body>
+  <header aria-label="En-tête">
+    <div class="container header-row">
+      <a href="#accueil" class="logo" data-link>Infini'Tif</a>
+      <nav id="nav" aria-label="Navigation principale">
+        <a href="#accueil" class="active" data-link>Accueil</a>
+        <a href="#prestations" data-link>Prestations</a>
+        <a href="#galerie" data-link>Galerie</a>
+        <a href="#contact" data-link>Contact</a>
+      </nav>
+      <div class="cta">
+        <a class="btn" href="tel:0325217662" aria-label="Appeler le salon"><i class="fa-solid fa-phone"></i> Appeler</a>
+        <a class="btn btn--ghost" target="_blank" rel="noopener" href="https://maps.google.com/?q=7+Rue+de+l'%C3%89tape+au+Vin,+10400+Nogent-sur-Seine"><i class="fa-solid fa-location-dot"></i> Itinéraire</a>
+        <button class="mobile-toggle" aria-label="Ouvrir le menu" id="menuBtn"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    <!-- Accueil -->
+    <section id="accueil" class="page active" aria-labelledby="home-title">
+      <div class="hero" style="background: url('images/fonds.jpg') center/cover no-repeat; position: relative; min-height: 90vh;">
+  <div style="background: rgba(0,0,0,0.55); position: absolute; inset: 0;"></div>
+  <div class="container" style="text-align:center; position: relative; z-index: 2;">
+    <span id="statusBadge" class="badge status" aria-live="polite">Statut d'ouverture</span>
+    <h1 id="home-title" style="color:white;">Infini'Tif — Salon de coiffure à Nogent-sur-Seine</h1>
+    <p class="lead" style="color:#f0f0f0;">Coiffure <strong>femmes, hommes et enfants</strong>. Service <strong>barbier</strong>. Vente de <strong>produits capillaires</strong>. <br>Sans rendez-vous selon l'affluence.</p>
+    <div class="badges" role="list">
+      <span class="badge"><i class="fa-solid fa-map-pin"></i> 7 Rue de l'Étape au Vin, 10400</span>
+      <span class="badge"><i class="fa-solid fa-phone"></i> 03 25 21 76 62</span>
+      <span class="badge" id="todayHours"><i class="fa-regular fa-clock"></i> Horaires du jour</span>
+    </div>
+    <!-- (les deux boutons 'Appeler' et 'Itinéraire' ont été retirés ici) -->
+    <div class="container info-band" style="max-width:760px">Pour connaître l'affluence du moment, n'hésitez pas à nous appeler.</div>
+  </div>
+</div>
+
+</div>
+
+                   <div class="container info-band" style="max-width:760px">Pour connaître l'affluence du moment, n'hésitez pas à nous appeler.</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <h2>Nos services essentiels</h2>
+          <p class="section-sub">Des prestations adaptées à tous : coupes, entretien de la barbe et conseils produits.</p>
+          <div class="grid">
+            <article class="card" aria-label="Coiffure">
+              <i class="fa-solid fa-scissors"></i>
+              <h3>Coiffure — Femmes • Hommes • Enfants</h3>
+              <p>Coupes classiques ou modernes, brushing et coiffage pour toutes les envies.</p>
+            </article>
+            <article class="card" aria-label="Barbier">
+              <i class="fa-solid fa-user-tie"></i>
+              <h3>Barbier</h3>
+              <p>Taille et entretien de la barbe pour un style net et soigné.</p>
+            </article>
+            <article class="card" aria-label="Produits capillaires">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <h3>Produits capillaires</h3>
+              <p>Conseils personnalisés et vente de produits pour prolonger les résultats à la maison.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="section" aria-labelledby="pratique-title">
+        <div class="container cols">
+          <section class="block" aria-labelledby="coord-title">
+            <h3 id="coord-title">Coordonnées</h3>
+            <p><strong>Infini'Tif</strong><br>7 Rue de l'Étape au Vin, 10400 Nogent-sur-Seine</p>
+            <p><i class="fa-solid fa-phone"></i> <a href="tel:0325217662">03 25 21 76 62</a></p>
+            <p><i class="fa-brands fa-facebook-f"></i> Infini'Tif — Nogent-sur-Seine (Facebook)</p>
+            <p><a class="btn" target="_blank" rel="noopener" href="https://maps.google.com/?q=7+Rue+de+l'%C3%89tape+au+Vin,+10400+Nogent-sur-Seine"><i class="fa-solid fa-location-dot"></i> Ouvrir dans Google Maps</a></p>
+          </section>
+
+          <section class="block" aria-labelledby="hours-title">
+            <h3 id="hours-title">Horaires</h3>
+            <ul class="list" id="hoursList" aria-live="polite">
+              <!-- générés via JS -->
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prestations -->
+    <section id="prestations" class="page" aria-labelledby="prest-title">
+      <div class="section">
+        <div class="container">
+          <h2 id="prest-title">Prestations</h2>
+          <p class="section-sub">Coiffure pour tous, service barbier et conseils produits. Pour tout renseignement, appelez-nous.</p>
+          <div class="grid">
+            <div class="card">
+              <h3>Coiffure</h3>
+              <p>Femmes, hommes, enfants — coupes, brushing et coiffage.</p>
+            </div>
+            <div class="card">
+              <h3>Barbier</h3>
+              <p>Taille, contours et entretien de la barbe.</p>
+            </div>
+            <div class="card">
+              <h3>Produits</h3>
+              <p>Shampoings, soins et conseils personnalisés.</p>
+            </div>
+          </div>
+          <div class="info-band" style="margin-top:20px">Les demandes techniques (coloration, balayage, etc.) peuvent être réalisées selon les disponibilités. Appelez pour en savoir plus.</div>
+          <div style="text-align:center;margin-top:18px">
+            <a class="btn" href="tel:0325217662"><i class="fa-solid fa-phone"></i> Appeler pour plus d'infos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galerie -->
+    <section id="galerie" class="page" aria-labelledby="gal-title">
+  <div class="section">
+    <div class="container">
+      <h2 id="gal-title">Galerie</h2>
+      <p class="section-sub">Quelques réalisations avant/après.</p>
+      <div class="grid">
+
+        <!-- Série 1 : Avant / Après -->
+        <div class="card">
+          <div class="ba-wrap">
+            <figure class="ba-item">
+              <img src="images/avant1.jpg" alt="Avant prestation coiffure">
+              <figcaption>Avant</figcaption>
+            </figure>
+            <figure class="ba-item">
+              <img src="images/apres1.jpg" alt="Après prestation coiffure">
+              <figcaption>Après</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Série 2 : Avant / Après -->
+        <div class="card">
+          <div class="ba-wrap">
+            <figure class="ba-item">
+              <img src="images/avant2.jpg" alt="Avant prestation coiffure homme">
+              <figcaption>Avant</figcaption>
+            </figure>
+            <figure class="ba-item">
+              <img src="images/apres2.jpg" alt="Après prestation coiffure homme">
+              <figcaption>Après</figcaption>
+            </figure>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="page" aria-labelledby="contact-title">
+      <div class="section">
+        <div class="container cols">
+          <div class="block">
+            <h2 id="contact-title">Nous contacter</h2>
+            <p><strong>Adresse :</strong> 7 Rue de l'Étape au Vin, 10400 Nogent-sur-Seine</p>
+            <p><strong>Téléphone :</strong> <a href="tel:0325217662">03 25 21 76 62</a></p>
+            <p><strong>Facebook :</strong> Infini'Tif — Nogent-sur-Seine</p>
+            <p style="margin-top:14px"><a class="btn" target="_blank" rel="noopener" href="https://maps.google.com/?q=7+Rue+de+l'%C3%89tape+au+Vin,+10400+Nogent-sur-Seine"><i class="fa-solid fa-location-dot"></i> Itinéraire</a></p>
+          </div>
+          <div class="block">
+            <h2>Horaires d'ouverture</h2>
+            <ul class="list" id="hoursList2"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-top">
+      <div class="footer-grid">
+        <div class="foot" style="grid-column:span 4">
+          <h4>Infini'Tif</h4>
+          <p>7 Rue de l'Étape au Vin<br>10400 Nogent-sur-Seine</p>
+          <p><a href="tel:0325217662">03 25 21 76 62</a></p>
+        </div>
+        <div class="foot" style="grid-column:span 4">
+          <h4>Horaires</h4>
+          <p>Lundi – Jeudi : 09h00–18h30</p>
+          <p>Vendredi : 09h00–20h00</p>
+          <p>Samedi : 08h30–17h00</p>
+          <p>Dimanche : fermé</p>
+        </div>
+        <div class="foot" style="grid-column:span 4">
+          <h4>Liens</h4>
+          <p><a href="#accueil" data-link>Accueil</a></p>
+          <p><a href="#prestations" data-link>Prestations</a></p>
+          <p><a href="#galerie" data-link>Galerie</a></p>
+          <p><a href="#contact" data-link>Contact</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© <span id="year"></span> Infini'Tif — Tous droits réservés.</div>
+      <div class="container" style="max-width:900px;text-align:left;margin-top:12px">
+        <hr style="border:0;border-top:1px solid #555;margin:12px 0">
+        <div>
+          <h3 style="font-family:'Playfair Display',serif;color:var(--primary);margin:0 0 8px">Politique de confidentialité</h3>
+          <p style="color:#d0d0d0;margin:0">Ce site ne collecte que les informations nécessaires au contact (le cas échéant). Aucune donnée n'est partagée avec des tiers. Pour exercer vos droits (accès, rectification, suppression), contactez-nous par téléphone.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Données horaires (réelles)
+    const HOURS = [
+      { label:'Lundi',    start:'09:00', end:'18:30' },
+      { label:'Mardi',    start:'09:00', end:'18:30' },
+      { label:'Mercredi', start:'09:00', end:'18:30' },
+      { label:'Jeudi',    start:'09:00', end:'18:30' },
+      { label:'Vendredi', start:'09:00', end:'20:00' },
+      { label:'Samedi',   start:'08:30', end:'17:00' },
+      { label:'Dimanche', start:null,    end:null    },
+    ];
+
+    // Map JS getDay() -> index in HOURS (0=Lundi)
+    const jsToHoursIndex = [6,0,1,2,3,4,5];
+
+    function nextOpening(now = new Date()){
+      for(let i=1;i<=7;i++){
+        const d = new Date(now);
+        d.setDate(now.getDate()+i);
+        const idx = jsToHoursIndex[d.getDay()];
+        const day = HOURS[idx];
+        if(day.start){
+          return { day: day.label, time: day.start };
+        }
+      }
+      return null;
+    }
+
+    function isOpenNow(now = new Date()){
+      const todayIdx = jsToHoursIndex[now.getDay()];
+      const today = HOURS[todayIdx];
+      if(!today.start) return { open:false, today, next: nextOpening(now) };
+
+      const [sh, sm] = today.start.split(':').map(Number);
+      const [eh, em] = today.end.split(':').map(Number);
+      const openTime = new Date(now); openTime.setHours(sh, sm, 0, 0);
+      const closeTime = new Date(now); closeTime.setHours(eh, em, 0, 0);
+      const open = now >= openTime && now <= closeTime;
+      return { open, today, closeTime, next: open ? null : nextOpening(now) };
+    }
+
+    function renderHours(listEl){
+      if(!listEl) return;
+      listEl.innerHTML = '';
+      const now = new Date();
+      const todayIdx = jsToHoursIndex[now.getDay()];
+      HOURS.forEach((h, i)=>{
+        const li = document.createElement('li');
+        const text = h.start ? `${h.start} – ${h.end}` : 'Fermé';
+        li.innerHTML = `<span>${h.label}</span><span>${text}</span>`;
+        if(i === todayIdx) li.classList.add('today');
+        listEl.appendChild(li);
+      });
+    }
+
+    function updateStatus(){
+      const badge = document.getElementById('statusBadge');
+      const todayHours = document.getElementById('todayHours');
+      const { open, today, closeTime, next } = isOpenNow();
+      if(todayHours){
+        todayHours.textContent = today.start ? `${today.label} · ${today.start} – ${today.end}` : `${today.label} · Fermé`;
+      }
+      if(!badge) return;
+      if(open){
+        const opts = { hour:'2-digit', minute:'2-digit' };
+        badge.textContent = `Ouvert aujourd'hui jusqu'à ${closeTime.toLocaleTimeString('fr-FR', opts)}`;
+        badge.classList.add('status');
+      }else{
+        if(next){
+          badge.textContent = `Fermé · Ouvre ${next.day} à ${next.time}`;
+        }else{
+          badge.textContent = 'Fermé';
+        }
+        badge.classList.remove('status');
+      }
+    }
+
+    // Hash routing
+    function showPageFromHash(){
+      const hash = window.location.hash || '#accueil';
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      const target = document.querySelector(hash);
+      if(target){ target.classList.add('active'); }
+
+      document.querySelectorAll('nav a[data-link], .footer a[data-link], .logo[data-link]').forEach(a=>a.classList.remove('active'));
+      const currentLink = document.querySelector(`a[href="${hash}"]`);
+      if(currentLink) currentLink.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const nav = document.getElementById('nav');
+    menuBtn?.addEventListener('click', ()=> nav.classList.toggle('open'));
+
+    // Delegate internal nav clicks
+    document.addEventListener('click', (e)=>{
+      const link = e.target.closest('a[data-link]');
+      if(link){
+        e.preventDefault();
+        const href = link.getAttribute('href');
+        history.pushState(null, '', href);
+        showPageFromHash();
+        nav.classList.remove('open');
+      }
+    });
+
+    // Initial renders
+    renderHours(document.getElementById('hoursList'));
+    renderHours(document.getElementById('hoursList2'));
+    updateStatus();
+    window.addEventListener('hashchange', showPageFromHash);
+    window.addEventListener('popstate', showPageFromHash);
+    showPageFromHash();
+
+    // Update year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
